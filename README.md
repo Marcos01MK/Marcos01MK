@@ -41,7 +41,7 @@ Web tools that turn a user's image/GIF into downloadable animated inventory and 
 - **Data & tools:** Supabase/Postgres, Firebase, Git/GitHub, Linux
 
 ## Links
-- Portfolio: https://saurus-dev.surge.sh/
+- Portfolio: https://mr-saurus-portfolio.surge.sh/
 - Profile page: https://saurus-profile.pages.dev/
 - LinkedIn: https://www.linkedin.com/in/marcos-rocha-1811563a5
 
