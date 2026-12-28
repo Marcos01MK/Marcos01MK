@@ -7,7 +7,7 @@
 Brazilian developer from Brasília, recently graduated in Systems Analysis and Development (ADS).
 I build web apps, Discord bots and tools people actually use — and I like giving them personality.
 
-**Currently looking for:** junior remote roles in development, technical support or QA.
+**Currently looking for:** roles in development, technical support or QA.
 
 ```text
 Class    → Future Senior Developer (support & QA friendly)
