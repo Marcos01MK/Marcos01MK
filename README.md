@@ -1,7 +1,7 @@
 <img width="1600" height="800" alt="banner" src="https://github.com/user-attachments/assets/8799fee2-f8c2-4119-846f-31b578bb9ab9" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=MARCOS+ROCHA+%F0%9F%A6%96;Senior+Developer+(in+training);Discord+Bot+Builder;Support+%26+QA+Friendly;Building+in+Public" alt="Marcos Rocha — Sin Dolor, No Hay Gloria!" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=MARCOS+ROCHA+%F0%9F%A6%96;Sin+Dolor,+No+Hay+Gloria!;Discord+Bot+Builder;Support+%26+QA+Friendly;Building+in+Public" alt="Marcos Rocha — Sin Dolor, No Hay Gloria!" />
 </p>
 
 Brazilian developer from Brasília, recently graduated in Systems Analysis and Development (ADS).
