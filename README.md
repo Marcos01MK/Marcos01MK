@@ -10,7 +10,7 @@ I build web apps, Discord bots and tools people actually use — and I like givi
 **Currently looking for:** roles in development, technical support or QA.
 
 ```text
-Class    → Future Senior Developer (support & QA friendly)
+Class    → Dinossaur Dev
 Origin   → Brasília, Brazil
 Build    → JavaScript/TypeScript + Python
 Covenant → Open source, building in public
